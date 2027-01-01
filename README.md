@@ -9,9 +9,9 @@
     </p>
 
 <p align="center">
-  <img src="main_menu_01.png" width="20%">
-  <img src="main_menu.png" width="20%">
-  <img src="main_menu_02.png" width="20%">
+  <img src="screenshots/main_menu_01.png" width="20%">
+  <img src="screenshots/main_menu.png" width="20%">
+  <img src="screenshots/main_menu_02.png" width="20%">
 </p>
 
 ## Возможности
@@ -29,9 +29,9 @@
 - Экран «Информация» — подсказки по работе и справочные данные: классы, знаки, коды опасности, документы при аварии, растворы для дегазации, сигналы газоспасателей, защитные костюмы.
 
 <p align="center">
-  <img src="main_menu_03.png" width="20%">
-  <img src="main_menu_04.png" width="20%">
-  <img src="main_menu_05.png" width="20%">
+  <img src="screenshots/main_menu_03.png" width="20%">
+  <img src="screenshots/main_menu_04.png" width="20%">
+  <img src="screenshots/main_menu_05.png" width="20%">
 </p>
 
 ## Установка
